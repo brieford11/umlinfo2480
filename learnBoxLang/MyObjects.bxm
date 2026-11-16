@@ -1,0 +1,39 @@
+<h1>My Objects</h1>
+<p>take one of your 10 Books in Excel books and create a BoxLang structure out of it's metadata. 
+    Use multiple structures to model as much of the metadata as you can including data from all four Excel Sheets 
+    (or SQL Tables). When you are done, dump out each of the objects you created.</p>
+<h3>My Objects Exercise</h3>
+
+<!--- 1. Core Book Metadata Structure --->
+<bx:set bookMetadata = {
+    title: "Mad Mabel",
+    author: "Sally Hepworth",
+    language: "English",
+    pages: 352
+}>
+
+<!--- 2. Publishing Details Structure --->
+<bx:set bookPublishing = {
+    publisher: "St. Martin Press",
+    publicationYear: 2026,
+    isbn: "1250284546",
+    cost: 10
+}>
+
+<!--- 3. Edition & Series Structure --->
+<bx:set bookEdition = {
+    edition: "Hardcover",
+    isSeries: "No",
+    seriesNumber: "N/A"
+}>
+
+<hr/>
+
+<h4>Dump of Book Metadata:</h4>
+<bx:dump var="#bookMetadata#">
+
+<h4>Dump of Publishing Info:</h4>
+<bx:dump var="#bookPublishing#">
+
+<h4>Dump of Edition Details:</h4>
+<bx:dump var="#bookEdition#">

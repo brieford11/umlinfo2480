@@ -1,0 +1,14 @@
+class {
+    function multiplyTheNumbers(
+            required numeric firstnum,
+            required numeric secondnum,
+            required numeric thirdnum) {
+        return firstnum * secondnum * thirdnum;
+    }
+    component {
+    // Function to multiply three numbers together
+    public numeric function multiplyThree(required numeric a, required numeric b, required numeric c) {
+        return arguments.a * arguments.b * arguments.c;
+    }
+}
+}

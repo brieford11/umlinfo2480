@@ -1,0 +1,48 @@
+<h3>Math Functions</h3>
+Exercise: Using the function in the main article as a model, write a function that will multiply two numbers together. Call the function and pass in several different combination of numbers (i.e. <code>#addNumbers(5,3)# &lt;br/> #addNumbers(100,223)# </code> etc.)
+
+
+<hr />
+Exercise: Can you make a form that accepts two numbers, submits it to the same page and then uses the function to add the two numbers together? All the information you need is in these docs.
+<h3>Math Function & Bonus Exercise</h3>
+
+<!-- 1. Calling our multiplication function with different combinations -->
+<p>Multiply 5 * 3 = <bx:output>#multiplyNumbers(5, 3)#</bx:output></p>
+<p>Multiply 100 * 223 = <bx:output>#multiplyNumbers(100, 223)#</bx:output></p>
+<p>Multiply 7 * 8 = <bx:output>#multiplyNumbers(7, 8)#</bx:output></p>
+
+<hr/>
+
+<!-- 2. Bonus Exercise: Form that accepts two numbers and adds them using a function -->
+<h4>Bonus: Add Two Numbers via Form</h4>
+<form method="post" action="">
+    <p>
+        <label>Number 1:</label><br>
+        <input type="text" name="num1" value="#form.num1 ?: 0#">
+    </p>
+    <p>
+        <label>Number 2:</label><br>
+        <input type="text" name="num2" value="#form.num2 ?: 0#">
+    </p>
+    <p>
+        <input type="submit" value="Add Numbers">
+    </p>
+</form>
+
+<!-- Check if the form has been submitted and display the result -->
+<bx:if structKeyExists(form, "num1") and len(form.num1) and len(form.num2)>
+    <p><strong>Result: 
+        <bx:output>
+            #form.num1# + #form.num2# = #addNumbers(val(form.num1), val(form.num2))#
+        </bx:output>
+    </strong></p>
+</bx:if>
+
+<hr/>
+
+<bx:script>
+// 3. Multiplication Function definition at the bottom
+function multiplyNumbers(a, b) {
+    return a * b;
+}
+</bx:script>

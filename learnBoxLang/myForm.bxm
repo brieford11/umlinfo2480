@@ -1,0 +1,37 @@
+<h3>My Form</h3>
+<p>Use HTML to create a form which submits to the same page. Make your form with 5 inputs that coincide with the 
+    properties in your database. On the page include <code>&lt;bx:dump var="#form#" label="The Form Data" /></code> 
+    so you can test the submission of the form.</p>
+    <h3>My Book Form Exercise</h3>
+
+<!-- Form that submits to the same page using POST -->
+<form method="post" action="">
+    <p>
+        <label>Book Title:</label><br>
+        <input type="text" name="bookTitle" placeholder="e.g., Mad Mabel">
+    </p>
+    <p>
+        <label>Author:</label><br>
+        <input type="text" name="author" placeholder="e.g., Sally Hepworth">
+    </p>
+    <p>
+        <label>Language:</label><br>
+        <input type="text" name="language" placeholder="e.g., English">
+    </p>
+    <p>
+        <label>Pages:</label><br>
+        <input type="text" name="pages" placeholder="e.g., 352">
+    </p>
+    <p>
+        <label>Cost:</label><br>
+        <input type="text" name="cost" placeholder="e.g., 10">
+    </p>
+    <p>
+        <input type="submit" value="Submit Book Info">
+    </p>
+</form>
+
+<hr/>
+
+<!-- Dump out the form scope to test submissions -->
+<bx:dump var="#form#" label="The Form Data">
