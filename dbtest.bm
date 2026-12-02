@@ -1,0 +1,6 @@
+<bx:DBInfo type="tables"
+name="yourinfo"
+datasource="Briana_Ford"
+ />
+
+ <bx:dump var="#yourinfo#" />
