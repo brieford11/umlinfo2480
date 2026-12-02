@@ -19,7 +19,7 @@
                 }
             },
             "datasources" : {
-                "**DSOURCENAME**":{
+                "**Briana_Ford**":{
                     "database":"${PDBNAME}",
                     "dbdriver":"mysql",
                     "host":"${PHOST}",
