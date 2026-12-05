@@ -1,4 +1,9 @@
 <!DOCTYPE html>
+<!--- TODO: The filenames that were causing problem had the wrong extensions. 
+    One was .nxm ( should be .bxm ) and 
+    dashboard, manageArticle, manageBooks, manageUsers and sessionManagement needed suffixes ( .bxm ).  
+    I renamed them. 
+--->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -16,12 +21,17 @@
     </header>
     <div id="horizontalnav" class="row">
         <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <!--- TODO: filename typo :) It was .nxm--->
             <bx:include template="managementNav.bxm" />
         </nav>
     </div>
     <div id="maincontent" class="row">
         <section id="center" class="col-sm-9 order-last">
          <section id="center" class="col-sm-12">
+            <!--- Maybe this is where the confusion came from. We are only passing on the main part of the file name
+                i.e. dashboard, manageArticle, manageBooks, manageUsers and sessionManagement. 
+                The include here is adding on the .bxm suffix. The filename definitely needs the .bxm no matter what.
+            --->
         <bx:include template="#tool#.bxm" />
         </section>
     </div>
@@ -34,6 +44,9 @@
         crossorigin="anonymous"></script>
 </body>
 </html>
+
+<!---
+    TODO: Ahh, I see the confusion. This was meant to be its own page as index.bxm in the root of the /finalproject folder. 
 <!DOCTYPE html>
 <html>
     <head>
@@ -44,3 +57,5 @@
         <p>If you are not forwarded automatically, <a href="/finalProject/public/">follow this link</a>.</p>
     </body>
 </html>
+
+--->

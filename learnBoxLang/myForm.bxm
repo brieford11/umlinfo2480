@@ -5,6 +5,7 @@
     <h3>My Book Form Exercise</h3>
 
 <!-- Form that submits to the same page using POST -->
+<!--- TODO: I was going to leave a note here that we needed to add the action #cgi_script_name#?p=myForm but evidently just leaving it blank submits it to the same page and query parameters. Funny how you can learn something so "basic" even after doing something a long time! Thanks! --->
 <form method="post" action="">
     <p>
         <label>Book Title:</label><br>

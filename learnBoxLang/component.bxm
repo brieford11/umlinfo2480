@@ -30,6 +30,7 @@
 <bx:if structKeyExists(form, "num1") and len(form.num1) and len(form.num2) and len(form.num3)>
     <bx:script>
         // Instantiate the component
+        //TODO: Good use of the `new` here. The docs have createObject("") but this is a better syntax
         calculator = new myComponent();
         
         // Call the function passing the three form values

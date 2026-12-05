@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<!--- TODO: I added this page as per the docs https://book.umlinfo2480.com/week-4/creating-the-management-page/forwardFromFinalProject/index.html --->
+<html>
+    <head>
+        <meta http-equiv="refresh" content="0; url=/finalProject/public/">
+        <title>Redirecting...</title>
+    </head>
+    <body>
+        <p>If you are not forwarded automatically, <a href="/finalProject/public/">follow this link</a>.</p>
+    </body>
+</html>

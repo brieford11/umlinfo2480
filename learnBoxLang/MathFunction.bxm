@@ -15,9 +15,13 @@ Exercise: Can you make a form that accepts two numbers, submits it to the same p
 
 <!-- 2. Bonus Exercise: Form that accepts two numbers and adds them using a function -->
 <h4>Bonus: Add Two Numbers via Form</h4>
+
+<!--- TODO: The reason this is displaying the raw #form.num1# is that we need to wrap the entire form in a <bx:output></bx:output> --->
+<bx:output>
 <form method="post" action="">
     <p>
         <label>Number 1:</label><br>
+        
         <input type="text" name="num1" value="#form.num1 ?: 0#">
     </p>
     <p>
@@ -28,12 +32,14 @@ Exercise: Can you make a form that accepts two numbers, submits it to the same p
         <input type="submit" value="Add Numbers">
     </p>
 </form>
+</bx:output>
 
 <!-- Check if the form has been submitted and display the result -->
 <bx:if structKeyExists(form, "num1") and len(form.num1) and len(form.num2)>
     <p><strong>Result: 
         <bx:output>
-            #form.num1# + #form.num2# = #addNumbers(val(form.num1), val(form.num2))#
+        <!--- TODO: This needs to match the name of the function below - multiplyNumbers --->
+            #form.num1# * #form.num2# = #multiplyNumbers(val(form.num1), val(form.num2))#
         </bx:output>
     </strong></p>
 </bx:if>

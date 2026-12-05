@@ -1,14 +1,15 @@
 class {
-    function multiplyTheNumbers(
+    //TODO: I left this commented out so you can see it. In BoxLang you define a class and thenput functions in it. The component is a remnant from when we were using CFML. Not sure if that is 
+    /*function multiplyTheNumbers(
             required numeric firstnum,
             required numeric secondnum,
             required numeric thirdnum) {
         return firstnum * secondnum * thirdnum;
     }
-    component {
+    component {*/
     // Function to multiply three numbers together
     public numeric function multiplyThree(required numeric a, required numeric b, required numeric c) {
         return arguments.a * arguments.b * arguments.c;
     }
 }
-}
+//}

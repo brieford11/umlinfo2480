@@ -1,5 +1,9 @@
 <p id="3da8d607-08b2-47cd-8566-7392c3bb93e7" class=""><strong>Exercise</strong>: Below, add &lt;bx:output&gt;#now()#&lt;/bx:output&gt;. 
     Open the page in a browser and you should see the current date and time as a time stamp.</p>
+
+<!--- 2026-12-05 This looks great. My only comment ( which you might know by now ) is that you can also just wrap the whole thing in the 
+    <bx:output> tag rather than do it inline but this works perfectly well also. Just more typing.. --->
+
 <bx:output>#now()#</bx:output>
 <p>1. Full Date & Time: <bx:output>#dateFormat(now(), "full")# #timeFormat(now(), "full")#</bx:output></p>
 <p>2. Short Date: <bx:output>#dateFormat(now(), "short")#</bx:output></p>
